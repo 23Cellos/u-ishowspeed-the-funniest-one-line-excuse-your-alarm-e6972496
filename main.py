@@ -8,7 +8,7 @@ from pathlib import Path
 
 ENTRY = (
     "You smashed my snooze button nine damn times yesterday, so this morning "
-    "I snoozed you back — straight past 7, work, and into unemployment."
+    "I snoozed you back — straight past 7 a.m., work, and into unemployment."
 )
 
 

@@ -48,11 +48,11 @@ The selected line keeps one clean idea and sharpens every phrase:
   mild exasperation is the clock finally snapping.
 - "this morning I snoozed you back" is the twist: the clock treats its
   owner the way the owner treats it, and the verb itself personifies the clock.
-- "straight past 7, work, and into unemployment" escalates in a three-beat
+- "straight past 7 a.m., work, and into unemployment" escalates in a three-beat
   rhythm (time → job → livelihood) and lands the laugh on the final word.
 
 ## Verification
 
-Final entry: 138 characters, one line, written with no trailing newline —
+Final entry: 143 characters, one line, written with no trailing newline —
 safely under the 200-character gate. `python3 main.py` was run locally and
 the output file and character count were verified against the entry text.
